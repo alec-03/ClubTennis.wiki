@@ -7,4 +7,4 @@
 # User Stories
 - [officer stories]()
 - [player stories]()
-- [prospect stories]()
+- [outsider stories]()

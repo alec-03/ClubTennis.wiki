@@ -1,0 +1,1 @@
+As a club officer, I want to be able to have a distinct sign in page from members, so that I can challenge other members while also being able to send out things like announcements.

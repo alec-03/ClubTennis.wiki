@@ -1,0 +1,1 @@
+As an officer, I want to manually edit club member details like standings, so that I can assign initial standings and fix any issues raised by club members.

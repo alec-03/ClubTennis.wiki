@@ -1,0 +1,1 @@
+As the club president, I want to be able to post announcements, so I can let members know about upcoming events, event signups, and weather cancellations.

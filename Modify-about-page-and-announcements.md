@@ -1,0 +1,1 @@
+As an officer, I want to be able to modify the about page and announcements, so that announcements and information is accurate.

@@ -4,7 +4,7 @@
 - [challenge match](https://github.com/peechoom/ClubTennis/wiki/Requirements-%E2%80%90-Challenge-Match)
 - [announcements](https://github.com/peechoom/ClubTennis/wiki/Requirements-%E2%80%90-Announcements)
 - [about page](https://github.com/peechoom/ClubTennis/wiki/Requirements-%E2%80%90-About-page)
-# User Stories
+# User Stories (active)
 - **officer stories**
   - [Add and remove members](https://github.com/peechoom/ClubTennis/wiki/Add-and-remove-club-members)
   - [Manually adjust member properties](https://github.com/peechoom/ClubTennis/wiki/Manually-adjust-club-members)

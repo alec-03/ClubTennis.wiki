@@ -1,0 +1,1 @@
+As a member, I want the option to enter my phone number, picture, and hometown, so that I can connect with other club members and meet outside of school/club.

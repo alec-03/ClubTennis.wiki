@@ -1,0 +1,1 @@
+As a prospective club member, I want to be able to view information on interest meetings and membership, so that I can join the club.

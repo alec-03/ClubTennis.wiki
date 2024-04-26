@@ -1,0 +1,1 @@
+As a club member, I want to be able to challenge other players, so that my standings on the ladder can improve.

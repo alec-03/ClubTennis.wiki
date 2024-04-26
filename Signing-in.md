@@ -1,0 +1,1 @@
+as a club member/officer, I want to be able to sign in to the application, so that when I send challenge matches, my opponent knows who challenged them.

@@ -6,8 +6,8 @@
 - [about page](https://github.com/peechoom/ClubTennis/wiki/Requirements-%E2%80%90-About-page)
 # User Stories
 - **officer stories**
-  - abc
-  - def
+  - [Add and remove members](https://github.com/peechoom/ClubTennis/wiki/Add-and-remove-club-members)
+  - [Manually adjust member properties](https://github.com/peechoom/ClubTennis/wiki/Manually-adjust-club-members)
 - **player stories**
   - abc
   - def

@@ -10,9 +10,12 @@
   - [Manually adjust member properties](https://github.com/peechoom/ClubTennis/wiki/Manually-adjust-club-members)
   - [Post announcements](https://github.com/peechoom/ClubTennis/wiki/Posting-new-announcements)
   - [modify announcements/info pages](https://github.com/peechoom/ClubTennis/wiki/Modify-about-page-and-announcements)
+  - [admin console](https://github.com/peechoom/ClubTennis/wiki/Admin-console)
 - **member stories**
+  - [signing in](https://github.com/peechoom/ClubTennis/wiki/Signing-in)
   - [challenge a player](https://github.com/peechoom/ClubTennis/wiki/Challenge-another-member)
   - [challenged player notifs](https://github.com/peechoom/ClubTennis/wiki/Challenge-match-notifications)
   - [announcement notifs](https://github.com/peechoom/ClubTennis/wiki/Email-announcement-updates)
+  - [contact info](https://github.com/peechoom/ClubTennis/wiki/Contact-info)
 - **outsider stories**
   - [view info](https://github.com/peechoom/ClubTennis/wiki/Prospect-interest-meetings)

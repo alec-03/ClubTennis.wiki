@@ -8,6 +8,7 @@
 - **officer stories**
   - [Add and remove members](https://github.com/peechoom/ClubTennis/wiki/Add-and-remove-club-members)
   - [Manually adjust member properties](https://github.com/peechoom/ClubTennis/wiki/Manually-adjust-club-members)
+  - [Post announcements](https://github.com/peechoom/ClubTennis/wiki/Posting-new-announcements)
 - **player stories**
   - abc
   - def

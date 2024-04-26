@@ -1,0 +1,1 @@
+As an officer, I want to be able to add and remove club members, so that I can control who has access to club features.

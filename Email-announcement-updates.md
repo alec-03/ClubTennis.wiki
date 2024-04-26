@@ -1,0 +1,1 @@
+As a club member, I want to receive an email when announcements are posted, so that I can be notified of cancellations and events.

@@ -1,3 +1,4 @@
+- [Dependencies](https://github.com/peechoom/ClubTennis/wiki/Libraries-&-Dependencies)
 # Formal Requirements
 - [general](https://github.com/peechoom/ClubTennis/wiki/Requirements-%E2%80%90-General-Features)
 - [ladder](https://github.com/peechoom/ClubTennis/wiki/Requirements-%E2%80%90-Ladder)

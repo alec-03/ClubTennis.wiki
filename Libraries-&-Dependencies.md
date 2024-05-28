@@ -6,6 +6,7 @@
 - [Google idtoken](https://pkg.go.dev/google.golang.org/api/idtoken) for validating Google id tokens
 ## Feature Dependencies
 - [Jordan Wright's Email library](https://github.com/jordan-wright/email) for sending email notifications regarding new challenge matches (is an older library)
+[Trumbowyg](https://github.com/Alex-D/Trumbowyg) for typing up announcements in-browser
 
 ## Testing Dependencies
 - [Testify](https://github.com/stretchr/testify) for cleaner, more JUnit-like unit testing

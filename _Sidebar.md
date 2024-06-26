@@ -1,5 +1,6 @@
 # Quick References
 - [Dependencies](https://github.com/peechoom/ClubTennis/wiki/Libraries-&-Dependencies)
+- [Daemon Thread Scheduiling](https://github.com/peechoom/ClubTennis/wiki/Daemon-schedules)
 # Formal Requirements
 - [general](https://github.com/peechoom/ClubTennis/wiki/Requirements-%E2%80%90-General-Features)
 - [ladder](https://github.com/peechoom/ClubTennis/wiki/Requirements-%E2%80%90-Ladder)
